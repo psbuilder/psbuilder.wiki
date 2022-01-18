@@ -1,5 +1,10 @@
 # Regular computers (Windows, personal GNU/Linux, Mac, etc.)
 Go to our [releases page](https://github.com/psbuilder/psbuilder/releases) to download the installer.
+
+If you do not want to use releases to download PsBuilder, your only option is Git. Use the following command:
+```
+git clone https://github.com/psbuilder/psbuilder.git psbuilder
+```
 # GitHub Actions (but not Azure DevOps)
 Add the following step before the first step that invokes the `PsBuilder.init` script:
 ```yaml
