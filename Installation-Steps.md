@@ -8,7 +8,7 @@ Add the following step before the first step that invokes the `PsBuilder.init` s
   with:
     repository: psbuilder/psbuilder
 ```
-This installs the latest PsBuilder as a git repository. **Note that you may get broken curves around the edge, so it is recommended to run a command to install a stable PsBuilder version instead by running the example below.** To execute the builder:
+This installs the latest PsBuilder as a git repository. **Note that you may get broken curves around the edge, so it is recommended to run a command to install a stable PsBuilder version instead by running the example below.** To execute the builder (Windows runners only):
 ```yaml
 - name: Invoke PsBuilder
   run: D:\a\psbuilder\psbuilder\PsBuilder.init.ps1
