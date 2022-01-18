@@ -13,7 +13,7 @@ This installs the latest PsBuilder as a git repository. **Note that you may get 
 - name: Invoke PsBuilder
   run: D:\a\psbuilder\psbuilder\PsBuilder.init.ps1
 ```
-## Use installer for stable PsBuilder
+## Use installer for stable PsBuilder (Windows runners only, again!)
 ```yaml
 - name: Install stable PsBuilder
   run: D:\a\psbuilder\psbuilder\installer.ps1
