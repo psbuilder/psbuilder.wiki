@@ -16,6 +16,7 @@ Add the following step before the first step that invokes the `PsBuilder.init` s
 This installs the latest PsBuilder as a git repository. To execute the builder (Windows runners only):
 ```yaml
 - run: D:\a\psbuilder\psbuilder\PsBuilder.init.ps1
+```
 ## Stable
 ```yaml
 - uses: dsaltares/fetch-gh-release-asset@master
