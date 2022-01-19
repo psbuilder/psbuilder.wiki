@@ -15,6 +15,13 @@ Add the following step before the first step that invokes the `PsBuilder.init` s
 ```
 This installs the latest PsBuilder as a git repository. To execute the builder (Windows runners only):
 ```yaml
-- name: Invoke PsBuilder
-  run: D:\a\psbuilder\psbuilder\PsBuilder.init.ps1
+- run: D:\a\psbuilder\psbuilder\PsBuilder.init.ps1
+## Stable
+```yaml
+- uses: dsaltares/fetch-gh-release-asset@master
+  with:
+   repo: "psbuilder/psbuilder"
+   version: "tags/v1.0"
+   file: "PsBuilder.ps1"
+   token: ${{ secrets.GITHUB_TOKEN }} # This is the generic token, but some workflows require a PAT
 ```
