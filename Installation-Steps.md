@@ -1,5 +1,5 @@
 # Regular computers (Windows, desktop GNU/Linux, Mac, etc.)
-Go to our [releases page](https://github.com/psbuilder/psbuilder/releases) to download the app.
+Go to our [releases page](https://github.com/psbuilder/psbuilder/releases) to download the app. You can get the latest version [here](https://github.com/psbuilder/psbuilder/releases/latest).
 
 If you do not want to use releases to download PsBuilder, your only option is Git. Use the following command:
 ```
