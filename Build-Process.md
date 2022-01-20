@@ -3,7 +3,7 @@ PsBuilder uses a PowerShell module, "PSBuilder", to build PowerShell scripts and
 >
 > © 2022 PsBuilder and contributors. All rights reserved.
 >
-> Contains script modules in order to function properly!
+> **Contains script modules in order to function properly!**
 >
 > Use of this application is governed by a BSD license in the `BSD3` file.
 
