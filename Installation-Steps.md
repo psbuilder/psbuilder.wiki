@@ -18,6 +18,7 @@ This installs the latest PsBuilder as a git repository. To execute the builder (
 - run: D:\a\psbuilder\psbuilder\PsBuilder.init.ps1
 ```
 ## Stable
+This only works on Linux since it uses a container action. For other runners, use `Invoke-WebRequest` on `pwsh` instead.
 ```yaml
 - uses: dsaltares/fetch-gh-release-asset@master
   with:
